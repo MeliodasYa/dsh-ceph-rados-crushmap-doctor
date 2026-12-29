@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-ceph-rados-crushmap-doctor
+      name: "dsh-ceph-rados-crushmap-doctor"
